@@ -19,3 +19,6 @@ uploads/*
 
 # OS files
 .DS_Store
+# Local backups and uploaded resume files
+backup_before_sync/
+files/
