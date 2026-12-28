@@ -4,7 +4,7 @@ from pdfminer3.pdfinterp import PDFResourceManager
 from pdfminer3.pdfinterp import PDFPageInterpreter
 from pdfminer3.converter import TextConverter
 import mammoth
-import textract
+
 import os
 import io
 
@@ -66,12 +66,7 @@ def read_files(file_path):
             except Exception:
                 print("Error reading docx file:" + filename)
 
-        if filename.endswith(".doc"):
-            try:
-                fileTXT.append(textract.process(file_path+filename).decode('utf-8'))
-            
-            except Exception:
-                print('Error reading .doc file :' + filename)
+      
     
     return fileTXT
 
