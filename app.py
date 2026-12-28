@@ -30,7 +30,7 @@ app = Flask(__name__)
 app.config['UPLOAD_FOLDER'] = UPLOAD_FOLDER
 app.config['DOWNLOAD_FOLDER'] = DOWNLOAD_FOLDER
 app.config['DATA_FOLDER'] = DATA_FOLDER
-app.config['SECRET_KEY'] = 'nani?!'
+app.config['SECRET_KEY'] = os.environ.get('SECRET_KEY')
 
 # Allowed extension you can set your own
 ALLOWED_EXTENSIONS = set(['txt', 'pdf', 'doc','docx'])
