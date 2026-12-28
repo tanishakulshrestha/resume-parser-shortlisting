@@ -33,7 +33,7 @@ app.config['DATA_FOLDER'] = DATA_FOLDER
 app.config['SECRET_KEY'] = os.environ.get('SECRET_KEY')
 
 # Allowed extension you can set your own
-ALLOWED_EXTENSIONS = set(['txt', 'pdf', 'doc','docx'])
+ALLOWED_EXTENSIONS = set(['txt', 'pdf','docx'])
 
 
 def allowed_file(filename):
