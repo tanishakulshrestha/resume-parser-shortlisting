@@ -30,11 +30,10 @@ pytz==2025.1
 regex==2024.11.6
 scikit-learn==1.6.1
 scipy==1.15.3
-six==1.12.0
+six==1.17.0
 sortedcontainers==2.4.0
 soupsieve==2.6
 SpeechRecognition==3.8.1
-textract==1.6.5
 threadpoolctl==3.5.0
 tqdm==4.67.1
 tzdata==2025.1
